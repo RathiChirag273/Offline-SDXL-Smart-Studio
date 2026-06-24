@@ -1,0 +1,45 @@
+# Local model weights and Hugging Face cache
+models/annotators/*
+models/controlnet-openpose-sdxl-1.0/*
+models/ip-adapter/*
+models/lora/*
+models/sdxl-base-1.0/*
+models/sdxl-inpaint-1.0/*
+
+.hf-cache/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local Python environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local IDE and agent metadata
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+
+# Windows and macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
